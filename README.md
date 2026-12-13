@@ -1,6 +1,8 @@
 # Tony Hughes
 
-I’m a creative strategist and designer working with teams in fintech, blockchain and emerging technology. I also design and build Android TV apps for people who love films, live television and music.
+I’m a creative strategist and designer working across fintech, blockchain and emerging technology. I also call myself a **Gentleman Coder**. “Vibe coder” sounds a little too tie-dye for my taste.
+
+I build apps for myself first. I work with AI agents including **ChatGPT**, **Claude** and **Hermes**, alongside local models like **DeepSeek**. Most of what I make grows out of my design work. Some of it follows me home, where I’m just as interested in how it feels to choose a film or put on an album.
 
 [View my design portfolio ↗](https://tonyhughesdesign.com)
 
