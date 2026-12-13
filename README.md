@@ -20,3 +20,9 @@ These are four projects where I’ve been working through those questions.
 ## How I build
 
 I work across Kotlin, Java and Jetpack Compose, with Media3 for playback and JavaScript for parts of the music interface. My favourite details are the ones you feel with a remote in hand, like where focus lands when you press Back or how quickly a channel change gets you to the picture.
+
+## Projects I build on
+
+**ShowStream** is my adaptation of [Nuvio TV](https://github.com/NuvioMedia/NuvioTV) by NuvioMedia and its contributors. **TV Launcher** builds on [CleanYourTV](https://github.com/Gathin23/cleanyourtv) by Gathin and the CleanYourTV community.
+
+**Live TV** uses [AndroidX Media3](https://github.com/androidx/media) for playback and [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) with [Whisper](https://github.com/openai/whisper) and [Silero VAD](https://github.com/snakers4/silero-vad) for speech recognition. **Stereo Room** uses [AndroidX WebKit](https://developer.android.com/jetpack/androidx/releases/webkit) and draws on [MusicBrainz](https://musicbrainz.org/) and the [Cover Art Archive](https://coverartarchive.org/).
